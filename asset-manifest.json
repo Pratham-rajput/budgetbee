@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/budgetbee/static/css/main.464cd727.css",
+    "main.js": "/budgetbee/static/js/main.9530111d.js",
+    "index.html": "/budgetbee/index.html",
+    "main.464cd727.css.map": "/budgetbee/static/css/main.464cd727.css.map",
+    "main.9530111d.js.map": "/budgetbee/static/js/main.9530111d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.464cd727.css",
+    "static/js/main.9530111d.js"
+  ]
+}
